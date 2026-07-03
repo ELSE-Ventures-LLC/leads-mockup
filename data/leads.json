@@ -552,9 +552,9 @@
           "googleRating": null,
           "googleReviews": null,
           "painPoints": "WEBSITE REDESIGN: Current site is not mobile-friendly, outdated design, no SSL security — losing potential customers who visit and leave immediately | SOCIAL MEDIA: Zero social media presence — missing out on free local exposure and customer engagement on Facebook and Instagram | GOOGLE ADS + REVIEWS: With only 0 reviews, a Google Ads campaign would drive immediate calls while building review count to outrank competitors",
-          "status": "not-started",
-          "siteSlug": null,
-          "branch": null
+          "status": "built",
+          "siteSlug": "tri-county-homes",
+          "branch": "mockup/tri-county-homes"
         },
         {
           "slug": "jackson-asphalt-and-concrete",
