@@ -1,0 +1,631 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scott Builders and Development — Residential Home Builder, Jackson, MS. Owner-Operated 19+ Years.</title>
+  <meta name="description" content="Scott Builders and Development LLC is an owner-operated residential builder serving Jackson, MS and a 70-mile radius. Custom homes, remodels, additions and subdivision development — licensed &amp; insured, MS Lic. R17011.">
+  <!-- Design mockup by AK Creative. Not the live site. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#F2EFE8">
+  <meta property="og:title" content="Scott Builders and Development — Jackson's Owner-Operated Home Builder">
+  <meta property="og:description" content="Custom homes to subdivisions. Licensed, insured, and on-site — Jackson, MS.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preload" href="assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jetbrains-mono-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <!-- shared SVG defs: rubber-stamp ink bleed -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <filter id="inkbleed" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" result="n" seed="7"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="1.6"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== PRELOADER — site mobilization ===== -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-row mono">
+        <span class="loader-tag">SCOTT BUILDERS</span>
+        <span class="loader-pct" id="loaderPct">0%</span>
+      </div>
+      <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+      <div class="loader-row mono loader-foot">
+        <span id="loaderMsg">MOBILIZING SITE…</span>
+        <span>19+ YEARS</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== CAD CURSOR ===== -->
+  <div class="xh" id="xh" aria-hidden="true">
+    <div class="xh-v" id="xhV"></div>
+    <div class="xh-h" id="xhH"></div>
+    <div class="xh-dot" id="xhDot"><span class="xh-ring"></span><span class="xh-label" id="xhLabel"></span></div>
+    <div class="xh-coords mono" id="xhCoords">X 0000 — Y 0000</div>
+  </div>
+
+  <!-- ===== TAPE-MEASURE SCROLL PROGRESS ===== -->
+  <div class="tape-ticks" aria-hidden="true"></div>
+  <div class="tape" id="tape" aria-hidden="true">
+    <div class="tape-fill" id="tapeFill"></div>
+  </div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="hdr" id="hdr">
+    <a class="brand" href="#top" aria-label="Scott Builders and Development — home">
+      <span class="brand-stamp" id="brandStamp">
+        <svg viewBox="0 0 34 34" aria-hidden="true"><rect x="1.5" y="1.5" width="31" height="31"/><path d="M17 9H7v8h10v8H7"/><path d="M20 9V25M20 9H27V16H20M20 17H28V25H20"/></svg>
+      </span>
+      <span class="brand-name">SCOTT<br>BUILDERS</span>
+    </a>
+    <nav class="nav mono" aria-label="Primary">
+      <a href="#services"><sup>01</sup>SCOPE</a>
+      <a href="#work"><sup>02</sup>WORK</a>
+      <a href="#process"><sup>03</sup>PROCESS</a>
+      <a href="#about"><sup>04</sup>OWNER-OP.</a>
+      <a href="#contact"><sup>05</sup>CONTACT</a>
+    </nav>
+    <div class="hdr-cta">
+      <a class="hdr-tel mono" href="tel:+16016243029">(601) 624-3029</a>
+      <a class="btn btn-sm magnetic" href="#contact"><span class="btn-ink"></span><span class="btn-label">START A PROJECT</span></a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobNav" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- mobile nav sheet -->
+  <div class="mob" id="mobNav" aria-hidden="true">
+    <nav class="mob-nav mono" aria-label="Mobile">
+      <a href="#services"><sup>01</sup>SCOPE OF WORK</a>
+      <a href="#work"><sup>02</sup>THE DRAWING SET</a>
+      <a href="#process"><sup>03</sup>CRITICAL PATH</a>
+      <a href="#about"><sup>04</sup>OWNER-OPERATED</a>
+      <a href="#contact"><sup>05</sup>CONTACT</a>
+    </nav>
+    <div class="mob-foot mono">
+      <a href="tel:+16016243029">(601) 624-3029</a>
+      <span>JACKSON, MISSISSIPPI</span>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ================= G-000 — COVER SHEET / HERO ================= -->
+    <section class="hero" id="top" data-sheet="G-000">
+      <div class="sheet-tag mono" aria-hidden="true">
+        <span class="sheet-no">SHEET G-000</span>
+        <span class="sheet-name">COVER SHEET</span>
+      </div>
+
+      <div class="hero-top">
+        <p class="kicker mono reveal">
+          <span class="kicker-dot" aria-hidden="true"></span>
+          JACKSON, MISSISSIPPI — RESIDENTIAL HOME BUILDER
+        </p>
+
+        <h1 class="hero-title" id="heroTitle">
+          <span class="line"><span class="word" data-text="SCOTT">SCOTT</span></span>
+          <span class="line"><span class="word word-accent" data-text="BUILDERS">BUILDERS</span></span>
+        </h1>
+
+        <!-- dimension line measuring the wordmark -->
+        <div class="dimline" aria-hidden="true">
+          <span class="dimline-tick"></span>
+          <span class="dimline-rule"></span>
+          <span class="dimline-label mono">19+ YEARS — OWNER-OPERATED, JACKSON MS</span>
+          <span class="dimline-rule"></span>
+          <span class="dimline-tick"></span>
+        </div>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-left">
+          <p class="hero-sub reveal">
+            Jackson’s owner-operated home builder for custom homes, remodels and
+            subdivision development. One licensed builder, on site from the first
+            stake to the final walk-through — no layers, no hand-offs.
+          </p>
+
+          <div class="hero-ctas reveal">
+            <a class="btn magnetic" href="#contact"><span class="btn-ink"></span><span class="btn-label">START YOUR HOME</span></a>
+            <a class="btn btn-ghost magnetic" href="#work"><span class="btn-ink"></span><span class="btn-label">SEE THE DRAWINGS ↓</span></a>
+          </div>
+        </div>
+
+        <div class="hero-right" aria-hidden="true">
+          <div class="stamp" id="heroStamp">
+            <span>ISSUED FOR</span>
+            <strong>CONSTRUCTION</strong>
+            <span class="stamp-date mono">07.02.2026 — REV 01</span>
+          </div>
+          <figure class="hero-art" id="heroArt">
+            <!-- @svg:hero-building -->
+          </figure>
+        </div>
+      </div>
+
+      <div class="hero-scrollcue mono" aria-hidden="true">
+        <span class="scrollcue-bar"></span> SCROLL FOR DRAWINGS
+      </div>
+
+      <!-- marquee -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track" id="marqueeTrack">
+          <span class="marquee-seg">
+            CUSTOM HOME CONSTRUCTION <i>✦</i> ADDITIONS &amp; REMODELS <i>✦</i> SUBDIVISION DEVELOPMENT <i>✦</i>
+            SPEC HOMES <i>✦</i> OWNER-OPERATED <i>✦</i> LICENSED &amp; INSURED <i>✦</i>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STATS BAND ================= -->
+    <section class="stats" aria-label="Company facts">
+      <div class="stats-grid">
+        <div class="stat reveal">
+          <span class="stat-num"><span class="count" data-to="19">0</span>+</span>
+          <span class="stat-label mono">YEARS BUILDING IN JACKSON</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat-num"><span class="count" data-to="70">0</span></span>
+          <span class="stat-label mono">MILE SERVICE RADIUS</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat-num"><span class="count" data-to="100">0</span>%</span>
+          <span class="stat-label mono">LOCALLY OWNED</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat-num">R17011</span>
+          <span class="stat-label mono">MS RESIDENTIAL BUILDER LICENSE</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= A-101 — SCOPE OF WORK / SERVICES ================= -->
+    <section class="svc" id="services" data-sheet="A-101">
+      <header class="sec-head">
+        <div class="sheet-tag mono" aria-hidden="true">
+          <span class="sheet-no">SHEET A-101</span>
+          <span class="sheet-name">SPECIFICATIONS</span>
+        </div>
+        <h2 class="sec-title reveal"><span class="sec-index mono">01</span>SCOPE OF<em> WORK</em></h2>
+        <p class="sec-sub reveal">Five ways to build with us. One builder, start to finish.</p>
+      </header>
+
+      <div class="svc-list" id="svcList">
+        <div class="svc-row" data-open="false">
+          <button class="svc-btn" aria-expanded="false" data-cursor="OPEN">
+            <span class="svc-idx mono">01</span>
+            <span class="svc-name">DESIGN &amp; SITE CONSULTATION</span>
+            <span class="svc-ref mono">SOW-01</span>
+            <span class="svc-plus" aria-hidden="true"></span>
+          </button>
+          <div class="svc-panel">
+            <div class="svc-panel-in">
+              <p>We sit down face to face before a line is drawn — matching your plan to
+              your lot and your budget, so nothing surprises you at permitting.</p>
+              <ul class="mono">
+                <li>FACE-TO-FACE PLANNING</li>
+                <li>LOT &amp; SITE EVALUATION</li>
+                <li>DETAILED BUDGETING</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="svc-row" data-open="false">
+          <button class="svc-btn" aria-expanded="false" data-cursor="OPEN">
+            <span class="svc-idx mono">02</span>
+            <span class="svc-name">CUSTOM HOME CONSTRUCTION</span>
+            <span class="svc-ref mono">SOW-02</span>
+            <span class="svc-plus" aria-hidden="true"></span>
+          </button>
+          <div class="svc-panel">
+            <div class="svc-panel-in">
+              <p>Ground-up custom homes with the owner on site — not a rotating cast of
+              project managers you meet once and never see again.</p>
+              <ul class="mono">
+                <li>SINGLE-FAMILY CUSTOM HOMES</li>
+                <li>PROFESSIONAL SUBCONTRACTOR CREWS</li>
+                <li>OWNER-OPERATOR ON SITE</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="svc-row" data-open="false">
+          <button class="svc-btn" aria-expanded="false" data-cursor="OPEN">
+            <span class="svc-idx mono">03</span>
+            <span class="svc-name">ADDITIONS &amp; REMODELS</span>
+            <span class="svc-ref mono">SOW-03</span>
+            <span class="svc-plus" aria-hidden="true"></span>
+          </button>
+          <div class="svc-panel">
+            <div class="svc-panel-in">
+              <p>Kitchens, additions, whole-home remodels — done by a crew that shows up
+              on the day they said they would, and finishes what they start.</p>
+              <ul class="mono">
+                <li>KITCHEN &amp; BATH REMODELS</li>
+                <li>ROOM ADDITIONS</li>
+                <li>WHOLE-HOME RENOVATIONS</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="svc-row" data-open="false">
+          <button class="svc-btn" aria-expanded="false" data-cursor="OPEN">
+            <span class="svc-idx mono">04</span>
+            <span class="svc-name">SUBDIVISION DEVELOPMENT</span>
+            <span class="svc-ref mono">SOW-04</span>
+            <span class="svc-plus" aria-hidden="true"></span>
+          </button>
+          <div class="svc-panel">
+            <div class="svc-panel-in">
+              <p>From raw lot to finished street — land development and spec/model homes
+              for builders and buyers who want it done by one accountable shop.</p>
+              <ul class="mono">
+                <li>RESIDENTIAL LOT DEVELOPMENT</li>
+                <li>SPEC &amp; MODEL HOMES</li>
+                <li>BUILDER-FINANCED OPTIONS</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="svc-row" data-open="false">
+          <button class="svc-btn" aria-expanded="false" data-cursor="OPEN">
+            <span class="svc-idx mono">05</span>
+            <span class="svc-name">GENERAL CONTRACTING</span>
+            <span class="svc-ref mono">SOW-05</span>
+            <span class="svc-plus" aria-hidden="true"></span>
+          </button>
+          <div class="svc-panel">
+            <div class="svc-panel-in">
+              <p>Licensed, insured, and 19-plus years in the Jackson market. One point of
+              contact from the first sketch to the last punch-list item.</p>
+              <ul class="mono">
+                <li>LICENSED &amp; INSURED — MS LIC. R17011</li>
+                <li>SELF-PERFORMED SITE SUPERVISION</li>
+                <li>SINGLE POINT OF CONTACT</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= A-201 — THE DRAWING SET / WORK ================= -->
+    <section class="work" id="work" data-sheet="A-201">
+      <div class="work-pin" id="workPin">
+        <header class="sec-head work-head">
+          <div class="sheet-tag mono" aria-hidden="true">
+            <span class="sheet-no">SHEETS A-201–205</span>
+            <span class="sheet-name">DRAWING SET</span>
+          </div>
+          <h2 class="sec-title reveal"><span class="sec-index mono">02</span>THE DRAWING<em> SET</em></h2>
+          <p class="sec-sub reveal">Residential capabilities, drawn to scale.<sup>†</sup></p>
+          <div class="work-counter mono" aria-hidden="true">
+            <span class="work-scrolldir">SCROLL ↓</span>
+            <span class="work-count">SHEET <span id="workIdx">01</span> / 05</span>
+            <span class="work-counter-rule"><span id="workRule"></span></span>
+            <span class="work-dir">→</span>
+          </div>
+        </header>
+
+        <div class="work-track" id="workTrack">
+          <article class="wcard">
+            <div class="wcard-no mono" aria-hidden="true">A-201</div>
+            <figure class="wcard-art"><!-- @svg:sheet-A-201 --></figure>
+            <div class="wcard-block">
+              <h3>CUSTOM NEW HOMES</h3>
+              <dl class="mono">
+                <div><dt>TYPE</dt><dd>SINGLE-FAMILY CUSTOM</dd></div>
+                <div><dt>DELIVERY</dt><dd>OWNER-BUILDER CONTRACT</dd></div>
+                <div><dt>SCALE</dt><dd>1,800–6,000 SF</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="wcard">
+            <div class="wcard-no mono" aria-hidden="true">A-202</div>
+            <figure class="wcard-art"><!-- @svg:sheet-A-202 --></figure>
+            <div class="wcard-block">
+              <h3>ADDITIONS &amp; REMODELS</h3>
+              <dl class="mono">
+                <div><dt>TYPE</dt><dd>WHOLE-HOME REMODEL / ADDITION</dd></div>
+                <div><dt>DELIVERY</dt><dd>NEGOTIATED</dd></div>
+                <div><dt>SCALE</dt><dd>PROJECT-SIZED</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="wcard">
+            <div class="wcard-no mono" aria-hidden="true">A-203</div>
+            <figure class="wcard-art"><!-- @svg:sheet-A-203 --></figure>
+            <div class="wcard-block">
+              <h3>SUBDIVISION DEVELOPMENT</h3>
+              <dl class="mono">
+                <div><dt>TYPE</dt><dd>RESIDENTIAL LOT DEVELOPMENT</dd></div>
+                <div><dt>DELIVERY</dt><dd>DEVELOPER-BUILDER</dd></div>
+                <div><dt>SCALE</dt><dd>MULTI-LOT</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="wcard">
+            <div class="wcard-no mono" aria-hidden="true">A-204</div>
+            <figure class="wcard-art"><!-- @svg:sheet-A-204 --></figure>
+            <div class="wcard-block">
+              <h3>SPEC &amp; MODEL HOMES</h3>
+              <dl class="mono">
+                <div><dt>TYPE</dt><dd>SPECULATIVE / MODEL HOME</dd></div>
+                <div><dt>DELIVERY</dt><dd>BUILDER-FINANCED</dd></div>
+                <div><dt>SCALE</dt><dd>1,500–4,000 SF</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="wcard">
+            <div class="wcard-no mono" aria-hidden="true">A-205</div>
+            <figure class="wcard-art"><!-- @svg:sheet-A-205 --></figure>
+            <div class="wcard-block">
+              <h3>GARAGES &amp; OUTBUILDINGS</h3>
+              <dl class="mono">
+                <div><dt>TYPE</dt><dd>DETACHED GARAGE / SHOP</dd></div>
+                <div><dt>DELIVERY</dt><dd>NEGOTIATED</dd></div>
+                <div><dt>SCALE</dt><dd>400–2,000 SF</dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+
+        <p class="work-note mono">† SHEETS SHOWN ARE REPRESENTATIVE PROJECT CAPABILITIES, NOT SPECIFIC PROJECTS.</p>
+      </div>
+    </section>
+
+    <!-- ================= S-301 — CRITICAL PATH / PROCESS ================= -->
+    <section class="proc" id="process" data-sheet="S-301">
+      <div class="proc-grid">
+        <div class="proc-left">
+          <div class="proc-sticky">
+            <div class="sheet-tag mono" aria-hidden="true">
+              <span class="sheet-no">SHEET S-301</span>
+              <span class="sheet-name">SEQUENCE</span>
+            </div>
+            <h2 class="sec-title reveal"><span class="sec-index mono">03</span>CRITICAL<em> PATH</em></h2>
+            <p class="sec-sub reveal">How a Scott Builders project runs — and how you’ll
+            always know where it stands.</p>
+            <div class="proc-tech reveal">
+              <p class="mono proc-tech-head">STANDARD ON EVERY JOB:</p>
+              <ul class="mono">
+                <li>— DIRECT ACCESS TO THE OWNER-BUILDER</li>
+                <li>— FACE-TO-FACE PROGRESS CHECK-INS</li>
+                <li>— DETAILED, UP-FRONT BUDGETING</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <ol class="proc-steps" id="procSteps">
+          <li class="pstep">
+            <span class="pstep-node" aria-hidden="true"></span>
+            <div class="pstep-head">
+              <span class="pstep-idx mono">PH-01</span>
+              <h3>DESIGN &amp; BUDGET</h3>
+              <span class="pstep-wk mono">WK 00–04</span>
+            </div>
+            <p>Site visit, plan selection or customization, and a real budget — before
+            permits are ever pulled.</p>
+          </li>
+          <li class="pstep">
+            <span class="pstep-node" aria-hidden="true"></span>
+            <div class="pstep-head">
+              <span class="pstep-idx mono">PH-02</span>
+              <h3>PERMITTING &amp; SITE PREP</h3>
+              <span class="pstep-wk mono">WK 03–07</span>
+            </div>
+            <p>Permits pulled, lot cleared and graded, utilities staged for the crews
+            behind them.</p>
+          </li>
+          <li class="pstep">
+            <span class="pstep-node" aria-hidden="true"></span>
+            <div class="pstep-head">
+              <span class="pstep-idx mono">PH-03</span>
+              <h3>FOUNDATION &amp; FRAMING</h3>
+              <span class="pstep-wk mono">WK 06–14</span>
+            </div>
+            <p>Slab or foundation poured, framed and dried-in. The house starts looking
+            like a house.</p>
+          </li>
+          <li class="pstep">
+            <span class="pstep-node" aria-hidden="true"></span>
+            <div class="pstep-head">
+              <span class="pstep-idx mono">PH-04</span>
+              <h3>INTERIOR FINISH</h3>
+              <span class="pstep-wk mono">WK 12–24</span>
+            </div>
+            <p>Rough-in mechanicals through trim, cabinets and paint — the long middle
+            stretch, tracked every week.</p>
+          </li>
+          <li class="pstep">
+            <span class="pstep-node" aria-hidden="true"></span>
+            <div class="pstep-head">
+              <span class="pstep-idx mono">PH-05</span>
+              <h3>WALK-THROUGH &amp; CLOSING</h3>
+              <span class="pstep-wk mono">WK 24–28</span>
+            </div>
+            <p>Final walk-through, punch list closed, keys handed over — and the
+            warranty starts, not the relationship ending.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= A-401 — FIELD RECORD / ABOUT ================= -->
+    <section class="about" id="about" data-sheet="A-401">
+      <div class="sheet-tag mono" aria-hidden="true">
+        <span class="sheet-no">SHEET A-401</span>
+        <span class="sheet-name">FIELD RECORD</span>
+      </div>
+
+      <blockquote class="bigquote reveal" id="bigQuote">
+        <p>NINETEEN YEARS.<br>ONE OWNER<br>ON EVERY<br><em>JOB SITE.</em></p>
+      </blockquote>
+
+      <div class="about-grid">
+        <div class="about-copy">
+          <p class="reveal"><strong>Scott Builders and Development</strong> is a locally
+          owned, owner-operated residential builder serving Jackson and roughly a
+          70-mile radius around it. Owner Matthew Scott Jr. has spent more than 19
+          years building custom homes, additions, remodels and subdivisions across the
+          metro — and he's still the one who shows up to your job site.</p>
+          <p class="reveal">There's no layer of project managers between you and the
+          builder. You talk to Matthew, you get a straight answer, and the person who
+          quoted your job is the person who runs it.</p>
+          <p class="reveal">Licensed and insured under Mississippi Residential Builder
+          License R17011 — the paperwork that backs up what the reputation already
+          says.</p>
+          <div class="about-creds mono reveal">
+            <span>RESIDENTIAL HOME BUILDER</span>
+            <span>LICENSED &amp; INSURED — MS LIC. R17011</span>
+            <span>SERVING JACKSON + 70-MILE RADIUS</span>
+          </div>
+        </div>
+        <figure class="about-map reveal" id="aboutMap">
+          <!-- @svg:map-mississippi -->
+          <figcaption class="mono">OFFICE — 4795 MCWILLIE DR, JACKSON, MS 39206<br>SERVING JACKSON &amp; THE SURROUNDING 70-MILE RADIUS</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= A-501 — RFP / CONTACT ================= -->
+    <section class="rfp" id="contact" data-sheet="A-501">
+      <div class="rfp-grid">
+        <div class="rfp-left">
+          <div class="sheet-tag mono sheet-tag-inv" aria-hidden="true">
+            <span class="sheet-no">SHEET A-501</span>
+            <span class="sheet-name">TRANSMITTAL</span>
+          </div>
+          <h2 class="sec-title reveal"><span class="sec-index mono">05</span>START<br>YOUR<em> HOME.</em></h2>
+          <p class="sec-sub reveal">Tell us what you’re building. We’ll come back with
+          straight answers and a real number.</p>
+
+          <address class="rfp-direct mono">
+            <a class="rfp-line" href="tel:+16016243029" data-cursor="CALL">
+              <span>T</span>(601) 624-3029
+            </a>
+            <a class="rfp-line" href="mailto:mattscottjr@gmail.com" data-cursor="WRITE">
+              <span>E</span>MATTSCOTTJR@GMAIL.COM
+            </a>
+            <span class="rfp-line">
+              <span>A</span>4795 MCWILLIE DR<br>JACKSON, MS 39206
+            </span>
+          </address>
+        </div>
+
+        <form class="rfp-form" id="rfpForm" novalidate>
+          <p class="rfp-form-tag mono">REQUEST FOR PROPOSAL — NO OBLIGATION, NO SALES CALL SCRIPT</p>
+          <div class="ff">
+            <label class="mono" for="f-name">01 — YOUR NAME</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+            <i class="ff-c ff-tl"></i><i class="ff-c ff-br"></i>
+          </div>
+          <div class="ff-row">
+            <div class="ff">
+              <label class="mono" for="f-email">02 — EMAIL</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required>
+              <i class="ff-c ff-tl"></i><i class="ff-c ff-br"></i>
+            </div>
+            <div class="ff">
+              <label class="mono" for="f-phone">03 — PHONE</label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel">
+              <i class="ff-c ff-tl"></i><i class="ff-c ff-br"></i>
+            </div>
+          </div>
+          <div class="ff-row">
+            <div class="ff">
+              <label class="mono" for="f-type">04 — PROJECT TYPE</label>
+              <select id="f-type" name="type">
+                <option>NEW CUSTOM HOME</option>
+                <option>ADDITION / REMODEL</option>
+                <option>SUBDIVISION / SPEC HOME</option>
+                <option>GARAGE / OUTBUILDING</option>
+                <option>NOT SURE YET</option>
+              </select>
+              <i class="ff-c ff-tl"></i><i class="ff-c ff-br"></i>
+            </div>
+            <div class="ff">
+              <label class="mono" for="f-sf">05 — APPROX. SIZE (SF)</label>
+              <input id="f-sf" name="sf" type="text" inputmode="numeric" placeholder="e.g. 2,400">
+              <i class="ff-c ff-tl"></i><i class="ff-c ff-br"></i>
+            </div>
+          </div>
+          <div class="ff">
+            <label class="mono" for="f-msg">06 — SCOPE, SITE &amp; TIMELINE</label>
+            <textarea id="f-msg" name="message" rows="4"></textarea>
+            <i class="ff-c ff-tl"></i><i class="ff-c ff-br"></i>
+          </div>
+          <button class="btn btn-paper magnetic rfp-submit" type="submit">
+            <span class="btn-ink"></span><span class="btn-label">TRANSMIT RFP →</span>
+          </button>
+          <div class="rfp-done" id="rfpDone" hidden>
+            <div class="stamp stamp-done">
+              <span>RECEIVED</span>
+              <strong>07.02.2026</strong>
+              <span class="stamp-date mono">WE’LL CALL WITHIN 1 BUSINESS DAY</span>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= A-001 — TITLE BLOCK / FOOTER ================= -->
+  <footer class="ftr" data-sheet="A-001">
+    <div class="ftr-titleblock mono" role="contentinfo">
+      <div class="tb-cell tb-logo">
+        <span class="brand-stamp brand-stamp-lg" id="hatTrigger" title="">
+          <svg viewBox="0 0 34 34" aria-hidden="true"><path d="M8 22c0-6 4-11 9-11s9 5 9 11" /><path d="M4 22h26v3H4z"/><path d="M14 11h6v4h-6z"/></svg>
+        </span>
+        <span>SCOTT<br>BUILDERS</span>
+      </div>
+      <div class="tb-cell"><span class="tb-k">PROJECT</span><span class="tb-v">SCOTTBUILDER.COM — FULL REDESIGN</span></div>
+      <div class="tb-cell"><span class="tb-k">CLIENT</span><span class="tb-v">SCOTT BUILDERS AND DEVELOPMENT, JACKSON MS</span></div>
+      <div class="tb-cell"><span class="tb-k">DRAWN BY</span><a class="tb-v" href="https://akcreativeco.com/" target="_blank" rel="noopener">AK CREATIVE CO. ↗</a></div>
+      <div class="tb-cell"><span class="tb-k">DATE</span><span class="tb-v">07.02.2026</span></div>
+      <div class="tb-cell"><span class="tb-k">SCALE</span><span class="tb-v">NTS</span></div>
+      <div class="tb-cell"><span class="tb-k">SHEET</span><span class="tb-v tb-sheet">A-001</span></div>
+    </div>
+    <div class="ftr-main">
+      <p class="ftr-tag">MEASURE TWICE.<br>BUILD ONCE.<br><em>OWNER-OPERATED.</em></p>
+      <nav class="ftr-nav mono" aria-label="Footer">
+        <a href="#services">SCOPE OF WORK</a>
+        <a href="#work">THE DRAWING SET</a>
+        <a href="#process">CRITICAL PATH</a>
+        <a href="#about">OWNER-OPERATED</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+      <div class="ftr-meta mono">
+        <a href="tel:+16016243029">(601) 624-3029</a>
+        <span>© 2026 SCOTT BUILDERS AND DEVELOPMENT</span>
+        <span class="ftr-egghint" title="Field note">FIELD NOTE: ↑↑↓↓←→←→BA — FOR THE BLUE SET</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== EGG LAYERS ===== -->
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+  <div class="hats" id="hats" aria-hidden="true"></div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

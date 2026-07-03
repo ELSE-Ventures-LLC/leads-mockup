@@ -467,9 +467,9 @@
           "googleRating": null,
           "googleReviews": null,
           "painPoints": "WEBSITE REDESIGN: Current site is not mobile-friendly, outdated design, no SSL security — losing potential customers who visit and leave immediately | SOCIAL MEDIA: Accounts exist but are inactive/abandoned — needs consistent content strategy to stay visible to local customers | GOOGLE ADS + REVIEWS: With only 0 reviews, a Google Ads campaign would drive immediate calls while building review count to outrank competitors",
-          "status": "not-started",
-          "siteSlug": null,
-          "branch": null
+          "status": "built",
+          "siteSlug": "scott-builders-and-development",
+          "branch": "mockup/scott-builders-and-development"
         },
         {
           "slug": "mid-state-construction",

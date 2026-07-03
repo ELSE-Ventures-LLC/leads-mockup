@@ -1,0 +1,11 @@
+{
+  // Scott Builders and Development mockup — Cloudflare Workers static assets
+  // Deploy: npx wrangler deploy   (from this directory, or `npm run deploy -- scott-builders-and-development`)
+  // First time: npx wrangler login
+  "name": "scott-builders-and-development",
+  "compatibility_date": "2026-06-12",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "single-page-application"
+  }
+}
